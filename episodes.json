@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-11-30-rundown-ai",
+      "title": "The Rundown AI \u2014 Nov 30: Encryption may be AI's next math target",
+      "description": "November thirtieth, twenty twenty six. The Rundown AI newsletter. Encryption may be AI's next math target.",
+      "newsletter": "rundown-ai",
+      "published": "2026-11-30T11:24:21+00:00",
+      "audio": "audio/2026-11-30-rundown-ai.mp3",
+      "bytes": 1505132,
+      "duration": 188,
+      "turns": 6
+    },
+    {
       "id": "2026-11-30-1440",
       "title": "The 1440 Daily Digest \u2014 Nov 30: Spanish Elections, Mouse Fertility, and the Best Croissants",
       "description": "November thirtieth, twenty twenty six. The 1440 Daily Digest newsletter. Spanish Elections, Mouse Fertility, and the Best Croissants.",
