@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-11-30-1440",
+      "title": "The 1440 Daily Digest \u2014 Nov 30: Spanish Elections, Mouse Fertility, and the Best Croissants",
+      "description": "November thirtieth, twenty twenty six. The 1440 Daily Digest newsletter. Spanish Elections, Mouse Fertility, and the Best Croissants.",
+      "newsletter": "1440",
+      "published": "2026-11-30T09:46:12+00:00",
+      "audio": "audio/2026-11-30-1440.mp3",
+      "bytes": 2159084,
+      "duration": 270,
+      "turns": 7
+    },
+    {
       "id": "2026-11-29-superhuman",
       "title": "Superhuman \u2014 Nov 29: Harder than diamonds",
       "description": "November twenty ninth, twenty twenty six. The Superhuman newsletter. Harder than diamonds.",
