@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-01-superhuman",
+      "title": "Superhuman \u2014 Dec 1: This AI computer gets smarter over time",
+      "description": "December first, twenty twenty six. The Superhuman newsletter. This AI computer gets smarter over time.",
+      "newsletter": "superhuman",
+      "published": "2026-12-01T14:29:16+00:00",
+      "audio": "audio/2026-12-01-superhuman.mp3",
+      "bytes": 1142444,
+      "duration": 143,
+      "turns": 6
+    },
+    {
       "id": "2026-12-01-rundown-ai",
       "title": "The Rundown AI \u2014 Dec 1: The AI slowdown, round two",
       "description": "December first, twenty twenty six. The Rundown AI newsletter. The AI slowdown, round two.",
