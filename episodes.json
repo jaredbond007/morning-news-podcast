@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-01-rundown-ai",
+      "title": "The Rundown AI \u2014 Dec 1: The AI slowdown, round two",
+      "description": "December first, twenty twenty six. The Rundown AI newsletter. The AI slowdown, round two.",
+      "newsletter": "rundown-ai",
+      "published": "2026-12-01T11:25:02+00:00",
+      "audio": "audio/2026-12-01-rundown-ai.mp3",
+      "bytes": 1501484,
+      "duration": 188,
+      "turns": 6
+    },
+    {
       "id": "2026-12-01-1440",
       "title": "The 1440 Daily Digest \u2014 Dec 1: Fort Hood Execution, Hurricane Season, and a Hologram Tree",
       "description": "December first, twenty twenty six. The 1440 Daily Digest newsletter. Fort Hood Execution, Hurricane Season, and a Hologram Tree.",
