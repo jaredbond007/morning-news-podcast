@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-02-1440",
+      "title": "The 1440 Daily Digest \u2014 Dec 2: Warren Buffett Dies, Jensen Huang Testifies, and Color of the Year",
+      "description": "December second, twenty twenty six. The 1440 Daily Digest newsletter. Warren Buffett Dies, Jensen Huang Testifies, and Color of the Year.",
+      "newsletter": "1440",
+      "published": "2026-12-02T09:45:22+00:00",
+      "audio": "audio/2026-12-02-1440.mp3",
+      "bytes": 2066732,
+      "duration": 258,
+      "turns": 7
+    },
+    {
       "id": "2026-12-01-superhuman",
       "title": "Superhuman \u2014 Dec 1: This AI computer gets smarter over time",
       "description": "December first, twenty twenty six. The Superhuman newsletter. This AI computer gets smarter over time.",
