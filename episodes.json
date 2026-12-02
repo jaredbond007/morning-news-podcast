@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-02-superhuman",
+      "title": "Superhuman \u2014 Dec 2: Google makes a big cancer claim",
+      "description": "December second, twenty twenty six. The Superhuman newsletter. Google makes a big cancer claim.",
+      "newsletter": "superhuman",
+      "published": "2026-12-02T14:29:23+00:00",
+      "audio": "audio/2026-12-02-superhuman.mp3",
+      "bytes": 1070828,
+      "duration": 134,
+      "turns": 7
+    },
+    {
       "id": "2026-12-02-rundown-ai",
       "title": "The Rundown AI \u2014 Dec 2: Amazon ships a top U.S",
       "description": "December second, twenty twenty six. The Rundown AI newsletter. Amazon ships a top U.S. open model.",
