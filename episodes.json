@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-02-rundown-ai",
+      "title": "The Rundown AI \u2014 Dec 2: Amazon ships a top U.S",
+      "description": "December second, twenty twenty six. The Rundown AI newsletter. Amazon ships a top U.S. open model.",
+      "newsletter": "rundown-ai",
+      "published": "2026-12-02T11:24:52+00:00",
+      "audio": "audio/2026-12-02-rundown-ai.mp3",
+      "bytes": 1508204,
+      "duration": 188,
+      "turns": 6
+    },
+    {
       "id": "2026-12-02-1440",
       "title": "The 1440 Daily Digest \u2014 Dec 2: Warren Buffett Dies, Jensen Huang Testifies, and Color of the Year",
       "description": "December second, twenty twenty six. The 1440 Daily Digest newsletter. Warren Buffett Dies, Jensen Huang Testifies, and Color of the Year.",
