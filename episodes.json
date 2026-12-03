@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-03-rundown-ai",
+      "title": "The Rundown AI \u2014 Dec 3: U.S",
+      "description": "December third, twenty twenty six. The Rundown AI newsletter. U.S. senator declares AI a national emergency.",
+      "newsletter": "rundown-ai",
+      "published": "2026-12-03T11:25:09+00:00",
+      "audio": "audio/2026-12-03-rundown-ai.mp3",
+      "bytes": 1407596,
+      "duration": 176,
+      "turns": 6
+    },
+    {
       "id": "2026-12-03-1440",
       "title": "The 1440 Daily Digest \u2014 Dec 3: Assault Weapons Bans, Animal Crossings, and a New Barbie",
       "description": "December third, twenty twenty six. The 1440 Daily Digest newsletter. Assault Weapons Bans, Animal Crossings, and a New Barbie.",

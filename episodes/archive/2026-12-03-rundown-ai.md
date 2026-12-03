@@ -1,0 +1,14 @@
+DATE: 2026-12-03
+SOURCE: drive-folder
+---
+December third, twenty twenty six. The Rundown AI newsletter. U.S. senator declares AI a national emergency.
+
+First, Senator Bernie Sanders declared AI a national emergency in a Senate floor speech, reading warnings from over a dozen AI lab leaders and researchers as his case for pausing advanced AI and banning superintelligence. He cited threats to the economy, jobs, privacy and democracy, but said the future existence of the human race is his greatest concern. Sanders said midterm voters in forty six of forty seven communities backed halting or limiting data centers, and cited polling that eighty one percent of Americans want more AI regulation. He said he is not a Luddite and that AI with oversight could aid health care, but called it insane to build technology many experts say can't be controlled. Only the president can formally declare a national emergency, so the call is symbolic, but Sanders plans to bring back his superintelligence ban and AI pause next year, when Democrats will control both the House and Senate.
+
+In this week's Nate's Notebook, Rundown AI educator Nate Grahek says that when AI won't listen, the job you gave it is usually too big. Instead of switching tools, break the work into the smallest piece AI can handle reliably, get that one piece working on the best model you can, and only then test cheaper models on it.
+
+Today's AI training guide shows how to use AI to build a hiring kit, turning what a new hire must accomplish into a scorecard, a job post and interview questions, then checking your interview notes against that scorecard after each conversation. The full guide is in the email.
+
+Then, Google released Gemini four Live and Gemini four Live Translate, real time voice models that answer and translate speech far faster than before, rolling out across Google's apps and coming to its smart glasses on December tenth. The new Live model starts talking in zero point three nine seconds, down from over a second, and developers can have it watch a camera or screen and speak up on its own. Live Translate now starts in one point eight three seconds, down from three point two, and works across more than seventy languages in the Google Translate app through any headphones. Gemini four Live ranks fourth on a customer service agent test at seventy nine point six percent, behind OpenAI's GPT Live one and voice startup Phonic, and Google's Antigravity coding app also gets a voice mode. Google doesn't win every benchmark, but it wins on speed and price, and few rivals can drop a model into apps people already use every day.
+
+The community AI workflow of the day comes from reader J. Scott, who used ChatGPT to analyze tax documents and build a call guide, then had the Flow assistant wait on hold with the IRS all day until a representative answered, winning nearly three thousand dollars in penalty and interest relief. The full workflow is in the email.
