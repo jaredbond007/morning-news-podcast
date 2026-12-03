@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-03-robotics",
+      "title": "The Rundown Robotics \u2014 Dec 3: China clamps down on advanced robot exports",
+      "description": "December third, twenty twenty six. The Rundown Robotics newsletter. China clamps down on advanced robot exports.",
+      "newsletter": "robotics",
+      "published": "2026-12-03T15:44:22+00:00",
+      "audio": "audio/2026-12-03-robotics.mp3",
+      "bytes": 1532972,
+      "duration": 192,
+      "turns": 5
+    },
+    {
       "id": "2026-12-03-superhuman",
       "title": "Superhuman \u2014 Dec 3: Jensen Huang's hot seat isn't cooling down anytime soon",
       "description": "December third, twenty twenty six. The Superhuman newsletter. Jensen Huang's hot seat isn't cooling down anytime soon.",
