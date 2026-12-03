@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-03-1440",
+      "title": "The 1440 Daily Digest \u2014 Dec 3: Assault Weapons Bans, Animal Crossings, and a New Barbie",
+      "description": "December third, twenty twenty six. The 1440 Daily Digest newsletter. Assault Weapons Bans, Animal Crossings, and a New Barbie.",
+      "newsletter": "1440",
+      "published": "2026-12-03T09:45:42+00:00",
+      "audio": "audio/2026-12-03-1440.mp3",
+      "bytes": 2093996,
+      "duration": 262,
+      "turns": 7
+    },
+    {
       "id": "2026-12-02-superhuman",
       "title": "Superhuman \u2014 Dec 2: Google makes a big cancer claim",
       "description": "December second, twenty twenty six. The Superhuman newsletter. Google makes a big cancer claim.",
