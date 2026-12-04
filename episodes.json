@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-04-1440",
+      "title": "The 1440 Daily Digest \u2014 Dec 4: Internet Warning, Pearl Harbor Telegram, and the Best of November",
+      "description": "December fourth, twenty twenty six. The 1440 Daily Digest newsletter. Internet Warning, Pearl Harbor Telegram, and the Best of November.",
+      "newsletter": "1440",
+      "published": "2026-12-04T09:45:38+00:00",
+      "audio": "audio/2026-12-04-1440.mp3",
+      "bytes": 1989932,
+      "duration": 249,
+      "turns": 7
+    },
+    {
       "id": "2026-12-03-robotics",
       "title": "The Rundown Robotics \u2014 Dec 3: China clamps down on advanced robot exports",
       "description": "December third, twenty twenty six. The Rundown Robotics newsletter. China clamps down on advanced robot exports.",
