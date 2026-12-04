@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-04-superhuman",
+      "title": "Superhuman \u2014 Dec 4: Sabi unveils Brain LLM, a thought reading model",
+      "description": "December fourth, twenty twenty six. The Superhuman newsletter. Sabi unveils Brain LLM, a thought reading model.",
+      "newsletter": "superhuman",
+      "published": "2026-12-04T14:44:28+00:00",
+      "audio": "audio/2026-12-04-superhuman.mp3",
+      "bytes": 1098092,
+      "duration": 137,
+      "turns": 7
+    },
+    {
       "id": "2026-12-04-rundown-ai",
       "title": "The Rundown AI \u2014 Dec 4: AI discoveries trigger Big Tech's encryption alarm",
       "description": "December fourth, twenty twenty six. The Rundown AI newsletter. AI discoveries trigger Big Tech's encryption alarm.",
