@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-04-rundown-ai",
+      "title": "The Rundown AI \u2014 Dec 4: AI discoveries trigger Big Tech's encryption alarm",
+      "description": "December fourth, twenty twenty six. The Rundown AI newsletter. AI discoveries trigger Big Tech's encryption alarm.",
+      "newsletter": "rundown-ai",
+      "published": "2026-12-04T11:24:06+00:00",
+      "audio": "audio/2026-12-04-rundown-ai.mp3",
+      "bytes": 1417580,
+      "duration": 177,
+      "turns": 6
+    },
+    {
       "id": "2026-12-04-1440",
       "title": "The 1440 Daily Digest \u2014 Dec 4: Internet Warning, Pearl Harbor Telegram, and the Best of November",
       "description": "December fourth, twenty twenty six. The 1440 Daily Digest newsletter. Internet Warning, Pearl Harbor Telegram, and the Best of November.",
