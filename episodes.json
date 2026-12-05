@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-05-1440",
+      "title": "The 1440 Daily Digest \u2014 Dec 5: Markets After Dark, Bolton Sentencing, and Gingerbread City",
+      "description": "December fifth, twenty twenty six. The 1440 Daily Digest newsletter. Markets After Dark, Bolton Sentencing, and Gingerbread City.",
+      "newsletter": "1440",
+      "published": "2026-12-05T09:45:06+00:00",
+      "audio": "audio/2026-12-05-1440.mp3",
+      "bytes": 1605164,
+      "duration": 201,
+      "turns": 11
+    },
+    {
       "id": "2026-12-04-superhuman",
       "title": "Superhuman \u2014 Dec 4: Sabi unveils Brain LLM, a thought reading model",
       "description": "December fourth, twenty twenty six. The Superhuman newsletter. Sabi unveils Brain LLM, a thought reading model.",
