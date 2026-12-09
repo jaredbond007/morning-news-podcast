@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-09-rundown-ai",
+      "title": "The Rundown AI \u2014 Dec 9: Google's new Banana brings image editing to the forefront",
+      "description": "December ninth, twenty twenty six. The Rundown AI newsletter. Google's new Banana brings image editing to the forefront.",
+      "newsletter": "rundown-ai",
+      "published": "2026-12-09T11:23:59+00:00",
+      "audio": "audio/2026-12-09-rundown-ai.mp3",
+      "bytes": 1515308,
+      "duration": 189,
+      "turns": 6
+    },
+    {
       "id": "2026-12-09-1440",
       "title": "The 1440 Daily Digest \u2014 Dec 9: Megaspeed Indictment, Social Media Ban, and Sledging",
       "description": "December ninth, twenty twenty six. The 1440 Daily Digest newsletter. Megaspeed Indictment, Social Media Ban, and Sledging.",
