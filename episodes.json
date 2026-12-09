@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-09-1440",
+      "title": "The 1440 Daily Digest \u2014 Dec 9: Megaspeed Indictment, Social Media Ban, and Sledging",
+      "description": "December ninth, twenty twenty six. The 1440 Daily Digest newsletter. Megaspeed Indictment, Social Media Ban, and Sledging.",
+      "newsletter": "1440",
+      "published": "2026-12-09T09:50:25+00:00",
+      "audio": "audio/2026-12-09-1440.mp3",
+      "bytes": 2053100,
+      "duration": 257,
+      "turns": 7
+    },
+    {
       "id": "2026-12-05-superhuman",
       "title": "Superhuman \u2014 Dec 5: A new humanoid player is coming",
       "description": "December fifth, twenty twenty six. The Superhuman newsletter. A new humanoid player is coming.",
