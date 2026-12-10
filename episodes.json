@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-10-superhuman",
+      "title": "Superhuman \u2014 Dec 10: Anthropic launches its own take on an App Store",
+      "description": "December tenth, twenty twenty six. The Superhuman newsletter. Anthropic launches its own take on an App Store.",
+      "newsletter": "superhuman",
+      "published": "2026-12-10T14:29:05+00:00",
+      "audio": "audio/2026-12-10-superhuman.mp3",
+      "bytes": 980588,
+      "duration": 122,
+      "turns": 7
+    },
+    {
       "id": "2026-12-10-rundown-ai",
       "title": "The Rundown AI \u2014 Dec 10: OpenAI tries to settle the AI water debate",
       "description": "December tenth, twenty twenty six. The Rundown AI newsletter. OpenAI tries to settle the AI water debate.",
