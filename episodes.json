@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-10-rundown-ai",
+      "title": "The Rundown AI \u2014 Dec 10: OpenAI tries to settle the AI water debate",
+      "description": "December tenth, twenty twenty six. The Rundown AI newsletter. OpenAI tries to settle the AI water debate.",
+      "newsletter": "rundown-ai",
+      "published": "2026-12-10T11:24:29+00:00",
+      "audio": "audio/2026-12-10-rundown-ai.mp3",
+      "bytes": 1269164,
+      "duration": 159,
+      "turns": 6
+    },
+    {
       "id": "2026-12-09-superhuman",
       "title": "Superhuman \u2014 Dec 9: Neuralese, AI's secret language",
       "description": "December ninth, twenty twenty six. The Superhuman newsletter. Neuralese, AI's secret language.",
