@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-11-rundown-ai",
+      "title": "The Rundown AI \u2014 Dec 11: Anthropic's Dario Amodei is TIME's Person of the Year",
+      "description": "December eleventh, twenty twenty six. The Rundown AI newsletter. Anthropic's Dario Amodei is TIME's Person of the Year.",
+      "newsletter": "rundown-ai",
+      "published": "2026-12-11T11:23:50+00:00",
+      "audio": "audio/2026-12-11-rundown-ai.mp3",
+      "bytes": 1295084,
+      "duration": 162,
+      "turns": 6
+    },
+    {
       "id": "2026-12-11-1440",
       "title": "The 1440 Daily Digest \u2014 Dec 11: Shutdown Deadline, Eisenkot Elected, and a Cat Sized Crocodile",
       "description": "December eleventh, twenty twenty six. The 1440 Daily Digest newsletter. Shutdown Deadline, Eisenkot Elected, and a Cat Sized Crocodile.",

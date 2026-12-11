@@ -1,0 +1,14 @@
+DATE: 2026-12-11
+SOURCE: drive-folder
+---
+December eleventh, twenty twenty six. The Rundown AI newsletter. Anthropic's Dario Amodei is TIME's Person of the Year.
+
+First, TIME named Anthropic CEO Dario Amodei its twenty twenty six Person of the Year, calling him the author of this dizzying moment and crediting him with leading an epoch defining race. He is the eighth business leader to earn the title alone, joining names like Jeff Bezos and Elon Musk. Amodei told TIME he expects things to get worse for a bit, but that the other side is a world that is fundamentally better and more safe, and he called some venture capitalists' vision for AI terrible. The profile is far from all praise: Jaan Tallinn, lead investor in Anthropic's earliest round, said the lab is among the leaders of a race that will likely result in the destruction of humanity, and TIME said some staff call themselves post economic after the one point five trillion dollar IPO. Last year TIME gave the title to the architects of AI, while this year Amodei stands alone after a run of top ranked models, safety scares and a Pentagon standoff.
+
+In Rowan's Corner, beginner tip number three is to get a second AI opinion on anything important, like a health question, a contract or a big purchase. Ask your usual AI, ask a different one the same question, then paste the second answer back into the first and ask where they disagree. It takes about two minutes. The full walkthrough is in the email.
+
+Today's AI training guide shows how to research a topic with AI and turn it into a PowerPoint deck, asking for a source behind every number, checking those numbers, editing an outline, and having AI build the file with charts and speaker notes. The full guide is in the email.
+
+Then, Anthropic moved Claude Duet, its proactive personal agent that watches your inbox, calendar and chats and starts tasks unprompted, out of research preview and into paid plans in more than one hundred fifty countries. Duet first arrived October twenty first for US users through a waitlist, and now has iPhone, Android and Mac apps plus a web version, with Enterprise able to request a beta. Eligible users' Duet work now uses a free five hundred dollar weekly credit before plan limits, which Anthropic's Mike Overell tied to users worried about usage limits. Users can also start a project or Claude Code session from Duet and watch its cloud browser, taking over mid task. Most of Europe is still left out, including the EU, UK and Switzerland.
+
+The community AI workflow of the day comes from reader Marvin Yeager, a facilities worker who uses Microsoft AI Chat as a second opinion when diagnosing electrical and heating and cooling problems, and to find the parts needed and where to buy them locally. Tested on repairs Marvin already knew, it was about ninety percent right. The full workflow is in the email.
