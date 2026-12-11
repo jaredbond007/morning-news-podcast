@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-10-robotics",
+      "title": "The Rundown Robotics \u2014 Dec 10: Apple targets twenty twenty seven for home robot",
+      "description": "December tenth, twenty twenty six. The Rundown Robotics newsletter. Apple targets twenty twenty seven for home robot.",
+      "newsletter": "robotics",
+      "published": "2026-12-11T01:01:15+00:00",
+      "audio": "audio/2026-12-10-robotics.mp3",
+      "bytes": 1361516,
+      "duration": 170,
+      "turns": 5
+    },
+    {
       "id": "2026-12-10-superhuman",
       "title": "Superhuman \u2014 Dec 10: Anthropic launches its own take on an App Store",
       "description": "December tenth, twenty twenty six. The Superhuman newsletter. Anthropic launches its own take on an App Store.",
