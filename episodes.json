@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-11-1440",
+      "title": "The 1440 Daily Digest \u2014 Dec 11: Shutdown Deadline, Eisenkot Elected, and a Cat Sized Crocodile",
+      "description": "December eleventh, twenty twenty six. The 1440 Daily Digest newsletter. Shutdown Deadline, Eisenkot Elected, and a Cat Sized Crocodile.",
+      "newsletter": "1440",
+      "published": "2026-12-11T09:46:05+00:00",
+      "audio": "audio/2026-12-11-1440.mp3",
+      "bytes": 2051948,
+      "duration": 256,
+      "turns": 7
+    },
+    {
       "id": "2026-12-10-robotics",
       "title": "The Rundown Robotics \u2014 Dec 10: Apple targets twenty twenty seven for home robot",
       "description": "December tenth, twenty twenty six. The Rundown Robotics newsletter. Apple targets twenty twenty seven for home robot.",
