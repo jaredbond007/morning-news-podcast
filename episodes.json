@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-12-1440",
+      "title": "The 1440 Daily Digest \u2014 Dec 12: Immortal Jellyfish, an Ethical Hacker, and Restaurant Trends",
+      "description": "December twelfth, twenty twenty six. The 1440 Daily Digest newsletter. Immortal Jellyfish, an Ethical Hacker, and Restaurant Trends.",
+      "newsletter": "1440",
+      "published": "2026-12-12T09:43:59+00:00",
+      "audio": "audio/2026-12-12-1440.mp3",
+      "bytes": 1525292,
+      "duration": 191,
+      "turns": 12
+    },
+    {
       "id": "2026-12-11-rundown-ai",
       "title": "The Rundown AI \u2014 Dec 11: Anthropic's Dario Amodei is TIME's Person of the Year",
       "description": "December eleventh, twenty twenty six. The Rundown AI newsletter. Anthropic's Dario Amodei is TIME's Person of the Year.",
