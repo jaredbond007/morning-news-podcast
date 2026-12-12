@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-12-superhuman",
+      "title": "Superhuman \u2014 Dec 12: This humanoid startup is in total meltdown",
+      "description": "December twelfth, twenty twenty six. The Superhuman newsletter. This humanoid startup is in total meltdown.",
+      "newsletter": "superhuman",
+      "published": "2026-12-12T17:29:31+00:00",
+      "audio": "audio/2026-12-12-superhuman.mp3",
+      "bytes": 1171820,
+      "duration": 146,
+      "turns": 8
+    },
+    {
       "id": "2026-12-12-1440",
       "title": "The 1440 Daily Digest \u2014 Dec 12: Immortal Jellyfish, an Ethical Hacker, and Restaurant Trends",
       "description": "December twelfth, twenty twenty six. The 1440 Daily Digest newsletter. Immortal Jellyfish, an Ethical Hacker, and Restaurant Trends.",
