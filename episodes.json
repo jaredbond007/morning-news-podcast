@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-13-superhuman",
+      "title": "Superhuman \u2014 Dec 13: NASA's Roman telescope returns first images",
+      "description": "December thirteenth, twenty twenty six. The Superhuman newsletter. NASA's Roman telescope returns first images.",
+      "newsletter": "superhuman",
+      "published": "2026-12-13T17:23:59+00:00",
+      "audio": "audio/2026-12-13-superhuman.mp3",
+      "bytes": 1219436,
+      "duration": 152,
+      "turns": 8
+    },
+    {
       "id": "2026-12-12-superhuman",
       "title": "Superhuman \u2014 Dec 12: This humanoid startup is in total meltdown",
       "description": "December twelfth, twenty twenty six. The Superhuman newsletter. This humanoid startup is in total meltdown.",

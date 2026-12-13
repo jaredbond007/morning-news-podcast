@@ -7,7 +7,7 @@
     <link>https://jaredbond007.github.io/morning-news-podcast/</link>
     <description>Daily summaries of the newsletters Jared subscribes to, read aloud. One episode per newsletter, published as each one arrives.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 17:29:31 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 17:23:59 +0000</lastBuildDate>
     <atom:link href="https://jaredbond007.github.io/morning-news-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Jared A. Bond</itunes:author>
     <itunes:summary>Daily summaries of the newsletters Jared subscribes to, read aloud. One episode per newsletter, published as each one arrives.</itunes:summary>
@@ -18,6 +18,16 @@
     <itunes:image href="https://jaredbond007.github.io/morning-news-podcast/cover.png"/>
     <itunes:category text="News"/>
     <itunes:explicit>no</itunes:explicit>
+    <item>
+      <title>Superhuman — Dec 13: NASA's Roman telescope returns first images</title>
+      <description>December thirteenth, twenty twenty six. The Superhuman newsletter. NASA's Roman telescope returns first images.</description>
+      <pubDate>Sun, 13 Dec 2026 17:23:59 +0000</pubDate>
+      <enclosure url="https://jaredbond007.github.io/morning-news-podcast/audio/2026-12-13-superhuman.mp3" length="1219436" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-13-superhuman</guid>
+      <itunes:author>Jared A. Bond</itunes:author>
+      <itunes:duration>2:32</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>Superhuman — Dec 12: This humanoid startup is in total meltdown</title>
       <description>December twelfth, twenty twenty six. The Superhuman newsletter. This humanoid startup is in total meltdown.</description>
