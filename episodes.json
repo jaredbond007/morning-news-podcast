@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-14-1440",
+      "title": "The 1440 Daily Digest \u2014 Dec 14: Serbia Blast, British Elite, and a Backflipping Pigeon",
+      "description": "December fourteenth, twenty twenty six. The 1440 Daily Digest newsletter. Serbia Blast, British Elite, and a Backflipping Pigeon.",
+      "newsletter": "1440",
+      "published": "2026-12-14T09:45:39+00:00",
+      "audio": "audio/2026-12-14-1440.mp3",
+      "bytes": 1931948,
+      "duration": 241,
+      "turns": 7
+    },
+    {
       "id": "2026-12-13-superhuman",
       "title": "Superhuman \u2014 Dec 13: NASA's Roman telescope returns first images",
       "description": "December thirteenth, twenty twenty six. The Superhuman newsletter. NASA's Roman telescope returns first images.",
