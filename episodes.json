@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-14-rundown-ai",
+      "title": "The Rundown AI \u2014 Dec 14: OpenAI is so back, says Sam Altman",
+      "description": "December fourteenth, twenty twenty six. The Rundown AI newsletter. OpenAI is so back, says Sam Altman.",
+      "newsletter": "rundown-ai",
+      "published": "2026-12-14T11:23:32+00:00",
+      "audio": "audio/2026-12-14-rundown-ai.mp3",
+      "bytes": 1330796,
+      "duration": 166,
+      "turns": 6
+    },
+    {
       "id": "2026-12-14-1440",
       "title": "The 1440 Daily Digest \u2014 Dec 14: Serbia Blast, British Elite, and a Backflipping Pigeon",
       "description": "December fourteenth, twenty twenty six. The 1440 Daily Digest newsletter. Serbia Blast, British Elite, and a Backflipping Pigeon.",

@@ -1,0 +1,14 @@
+DATE: 2026-12-14
+SOURCE: drive-folder
+---
+December fourteenth, twenty twenty six. The Rundown AI newsletter. OpenAI is so back, says Sam Altman.
+
+First, OpenAI released GPT six point three Astra, a model that takes in video and sound and can sometimes work for over a day, just weeks after six point two frustrated users and CEO Sam Altman said, please forgive us for the last model. Astra trails Claude Fable five point two by one point on Artificial Analysis's overall index at a quarter of the cost, but beats it on legal, science and finance tests. It now hears and watches clips directly instead of using transcripts, cutting the estimated cost per answer on an hour long video test from five dollars eleven cents to twenty six cents. A new Persistent mode gives it up to a full day per problem, lifting its score on hard internal math research problems from sixty seven point three to seventy eight point five percent. OpenAI's Thibault Sottiaux said they have never seen adoption of a model grow this fast, though the question is whether it can hold off Anthropic's and Google's next releases.
+
+In the Rundown Roundtable, staff shared real AI uses. Developer Adrian uploaded insurance documents and checkup brochures to ChatGPT to spot overlapping coverage and compare screening packages, and writer Jennifer uses ChatGPT Voice to drill French pronunciation and rhythm. The full writeups are in the email.
+
+Today's AI training guide shows how to answer customer emails with AI that knows your business, turning your website and a few past replies into a one page fact sheet saved in a project, so the AI drafts replies in your voice and flags gaps instead of guessing. The full guide is in the email.
+
+Then, Meta introduced two brain AI projects. Universal Brain Model reads five types of brain data, trained on thirteen years of public recordings from more than thirty five thousand people by blanking out seventy five percent of each clip and predicting the rest. It ranked first for every device type on a seventy four task test against sixty other models, in a field where researchers usually build a separate AI for each machine. Brain Perception Decoder used MRI data from four people who each watched sixty five hours of shows like Friends, turning thirty seconds of scans into matching clips with audio and text. Meta's Alexandr Wang called it a true breakthrough, though results still miss who is on screen and reword dialogue.
+
+The community AI workflow of the day comes from reader Stephen Moran, a father and bootstrapped founder of Aero's Family Travel, who built a small AI team with set roles: ChatGPT for strategy, Muse for research, ChatGPT Work for website and content tasks, and ElevenLabs for narrating travel bulletins, cutting each bulletin from about forty five minutes to five. The full workflow is in the email.
