@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-15-1440",
+      "title": "The 1440 Daily Digest \u2014 Dec 15: Extradition Plans, Buffett's Will, and Nostril Anatomy",
+      "description": "December fifteenth, twenty twenty six. The 1440 Daily Digest newsletter. Extradition Plans, Buffett's Will, and Nostril Anatomy.",
+      "newsletter": "1440",
+      "published": "2026-12-15T09:45:50+00:00",
+      "audio": "audio/2026-12-15-1440.mp3",
+      "bytes": 2232620,
+      "duration": 279,
+      "turns": 7
+    },
+    {
       "id": "2026-12-14-robotics",
       "title": "The Rundown Robotics \u2014 Dec 14: Europe's AI prodigy buys an army of hands",
       "description": "December fourteenth, twenty twenty six. The Rundown Robotics newsletter. Europe's AI prodigy buys an army of hands.",
