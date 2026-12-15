@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-15-rundown-ai",
+      "title": "The Rundown AI \u2014 Dec 15: OpenAI's Skydive runs your computer by voice",
+      "description": "December fifteenth, twenty twenty six. The Rundown AI newsletter. OpenAI's Skydive runs your computer by voice.",
+      "newsletter": "rundown-ai",
+      "published": "2026-12-15T11:24:50+00:00",
+      "audio": "audio/2026-12-15-rundown-ai.mp3",
+      "bytes": 1514540,
+      "duration": 189,
+      "turns": 6
+    },
+    {
       "id": "2026-12-15-1440",
       "title": "The 1440 Daily Digest \u2014 Dec 15: Extradition Plans, Buffett's Will, and Nostril Anatomy",
       "description": "December fifteenth, twenty twenty six. The 1440 Daily Digest newsletter. Extradition Plans, Buffett's Will, and Nostril Anatomy.",

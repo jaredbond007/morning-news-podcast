@@ -7,7 +7,7 @@
     <link>https://jaredbond007.github.io/morning-news-podcast/</link>
     <description>Daily summaries of the newsletters Jared subscribes to, read aloud. One episode per newsletter, published as each one arrives.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 09:45:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:24:50 +0000</lastBuildDate>
     <atom:link href="https://jaredbond007.github.io/morning-news-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Jared A. Bond</itunes:author>
     <itunes:summary>Daily summaries of the newsletters Jared subscribes to, read aloud. One episode per newsletter, published as each one arrives.</itunes:summary>
@@ -18,6 +18,16 @@
     <itunes:image href="https://jaredbond007.github.io/morning-news-podcast/cover.png"/>
     <itunes:category text="News"/>
     <itunes:explicit>no</itunes:explicit>
+    <item>
+      <title>The Rundown AI — Dec 15: OpenAI's Skydive runs your computer by voice</title>
+      <description>December fifteenth, twenty twenty six. The Rundown AI newsletter. OpenAI's Skydive runs your computer by voice.</description>
+      <pubDate>Tue, 15 Dec 2026 11:24:50 +0000</pubDate>
+      <enclosure url="https://jaredbond007.github.io/morning-news-podcast/audio/2026-12-15-rundown-ai.mp3" length="1514540" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-15-rundown-ai</guid>
+      <itunes:author>Jared A. Bond</itunes:author>
+      <itunes:duration>3:09</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
       <title>The 1440 Daily Digest — Dec 15: Extradition Plans, Buffett's Will, and Nostril Anatomy</title>
       <description>December fifteenth, twenty twenty six. The 1440 Daily Digest newsletter. Extradition Plans, Buffett's Will, and Nostril Anatomy.</description>
