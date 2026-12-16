@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-16-1440",
+      "title": "The 1440 Daily Digest \u2014 Dec 16: Alex Pretti Charges, Cancer Test, and Doughverflow",
+      "description": "December sixteenth, twenty twenty six. The 1440 Daily Digest newsletter. Alex Pretti Charges, Cancer Test, and Doughverflow.",
+      "newsletter": "1440",
+      "published": "2026-12-16T09:45:26+00:00",
+      "audio": "audio/2026-12-16-1440.mp3",
+      "bytes": 1980524,
+      "duration": 247,
+      "turns": 7
+    },
+    {
       "id": "2026-12-15-superhuman",
       "title": "Superhuman \u2014 Dec 15: Gemini challenges Muse",
       "description": "December fifteenth, twenty twenty six. The Superhuman newsletter. Gemini challenges Muse.",
