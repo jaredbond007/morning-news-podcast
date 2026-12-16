@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-16-rundown-ai",
+      "title": "The Rundown AI \u2014 Dec 16: Google gives music its own Nano Banana",
+      "description": "December sixteenth, twenty twenty six. The Rundown AI newsletter. Google gives music its own Nano Banana.",
+      "newsletter": "rundown-ai",
+      "published": "2026-12-16T11:25:06+00:00",
+      "audio": "audio/2026-12-16-rundown-ai.mp3",
+      "bytes": 1462892,
+      "duration": 183,
+      "turns": 6
+    },
+    {
       "id": "2026-12-16-1440",
       "title": "The 1440 Daily Digest \u2014 Dec 16: Alex Pretti Charges, Cancer Test, and Doughverflow",
       "description": "December sixteenth, twenty twenty six. The 1440 Daily Digest newsletter. Alex Pretti Charges, Cancer Test, and Doughverflow.",
