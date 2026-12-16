@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-16-superhuman",
+      "title": "Superhuman \u2014 Dec 16: GPT six point three reads lips",
+      "description": "December sixteenth, twenty twenty six. The Superhuman newsletter. GPT six point three reads lips.",
+      "newsletter": "superhuman",
+      "published": "2026-12-16T14:29:07+00:00",
+      "audio": "audio/2026-12-16-superhuman.mp3",
+      "bytes": 1159916,
+      "duration": 145,
+      "turns": 7
+    },
+    {
       "id": "2026-12-16-rundown-ai",
       "title": "The Rundown AI \u2014 Dec 16: Google gives music its own Nano Banana",
       "description": "December sixteenth, twenty twenty six. The Rundown AI newsletter. Google gives music its own Nano Banana.",
