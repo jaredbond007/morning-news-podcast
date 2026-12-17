@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-17-superhuman",
+      "title": "Superhuman \u2014 Dec 17: Lights, camera, Meta",
+      "description": "December seventeenth, twenty twenty six. The Superhuman newsletter. Lights, camera, Meta.",
+      "newsletter": "superhuman",
+      "published": "2026-12-17T14:28:52+00:00",
+      "audio": "audio/2026-12-17-superhuman.mp3",
+      "bytes": 1233452,
+      "duration": 154,
+      "turns": 7
+    },
+    {
       "id": "2026-12-17-rundown-ai",
       "title": "The Rundown AI \u2014 Dec 17: Four states sue AI labs over safety risks",
       "description": "December seventeenth, twenty twenty six. The Rundown AI newsletter. Four states sue AI labs over safety risks.",
