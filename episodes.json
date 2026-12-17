@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-17-robotics",
+      "title": "The Rundown Robotics \u2014 Dec 17: The twenty point six billion dollar startup giving robots a brain",
+      "description": "December seventeenth, twenty twenty six. The Rundown Robotics newsletter. The twenty point six billion dollar startup giving robots a brain.",
+      "newsletter": "robotics",
+      "published": "2026-12-17T15:49:29+00:00",
+      "audio": "audio/2026-12-17-robotics.mp3",
+      "bytes": 1454828,
+      "duration": 182,
+      "turns": 5
+    },
+    {
       "id": "2026-12-17-superhuman",
       "title": "Superhuman \u2014 Dec 17: Lights, camera, Meta",
       "description": "December seventeenth, twenty twenty six. The Superhuman newsletter. Lights, camera, Meta.",
