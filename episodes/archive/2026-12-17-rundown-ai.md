@@ -1,0 +1,14 @@
+DATE: 2026-12-17
+SOURCE: drive-folder
+---
+December seventeenth, twenty twenty six. The Rundown AI newsletter. Four states sue AI labs over safety risks.
+
+Attorneys general from four states sued OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese AI labs, calling for a freeze on high risk AI work until outside monitors deem it safe, and using the labs' own warnings as key evidence. Kentucky Attorney General Russell Coleman said the target is AI that could cause or enable major harm, not the models most Americans use in their searches and chats. The states want labs to spend no more than ten percent of their compute on advancing AI and at least ten percent on safety, claiming Anthropic puts seventy percent toward research and development, safety included. New Hampshire's attorney general said the labs are getting what they have said they want, with the suit citing Dario Amodei's own support for court orders on risky models. It also argues that slowing US labs would slow China, since its progress builds on American models, though a US ruling cannot block releases overseas.
+
+In Nate's Notebook, Rundown educator Nate Grahek says GPT six point three Astra now edits video better than he does. His idea is to hand it long podcasts or training videos and ask for a personal ten minute highlight reel that skips sales pitches and what you already know. The full notebook is in the email.
+
+The AI training guide shows how to turn on a ChatGPT setting that learns your writing style from past messages, optionally from Gmail or Outlook, so its email drafts sound like you instead of needing a rewrite. The full guide is in the email.
+
+Google backed off its plan to take Search away from schools that block AI, promising them a version with no AI as part of a one billion dollar settlement with the Federal Trade Commission over claims it switched Gemini on for kids without asking parents. In November, education VP Chris Phillips had said Search and AI are deeply integrated, so schools blocking student AI would lose Search too. New York City Mayor Zohran Mamdani and Senator Richard Blumenthal accused Google of forcing AI on schools, and more than seven hundred Google employees petitioned to let schools opt out. Under the deal, Google cannot charge more or retaliate against schools and parents that choose AI free Search, and must keep that option for five years. The one billion dollars, a record under the US children's privacy law, goes to the Treasury, not families.
+
+The community AI workflow of the day comes from reader Alison Dymond, who used ChatGPT as a development partner to turn an ICT team's physical in office whiteboard into an interactive digital one on the team intranet, showing who is in the office, remote or on leave, built with the Microsoft tools they already had. The full workflow is in the email.

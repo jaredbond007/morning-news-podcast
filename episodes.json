@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-17-rundown-ai",
+      "title": "The Rundown AI \u2014 Dec 17: Four states sue AI labs over safety risks",
+      "description": "December seventeenth, twenty twenty six. The Rundown AI newsletter. Four states sue AI labs over safety risks.",
+      "newsletter": "rundown-ai",
+      "published": "2026-12-17T11:24:44+00:00",
+      "audio": "audio/2026-12-17-rundown-ai.mp3",
+      "bytes": 1327532,
+      "duration": 166,
+      "turns": 6
+    },
+    {
       "id": "2026-12-17-1440",
       "title": "The 1440 Daily Digest \u2014 Dec 17: AI Lawsuit, Cuba Pressure, and White Christmas Odds",
       "description": "December seventeenth, twenty twenty six. The 1440 Daily Digest newsletter. AI Lawsuit, Cuba Pressure, and White Christmas Odds.",
