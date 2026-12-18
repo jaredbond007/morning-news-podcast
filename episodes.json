@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-18-superhuman",
+      "title": "Superhuman \u2014 Dec 18: This chatbot's stuck in the nineties",
+      "description": "December eighteenth, twenty twenty six. The Superhuman newsletter. This chatbot's stuck in the nineties.",
+      "newsletter": "superhuman",
+      "published": "2026-12-18T14:29:43+00:00",
+      "audio": "audio/2026-12-18-superhuman.mp3",
+      "bytes": 1108076,
+      "duration": 138,
+      "turns": 7
+    },
+    {
       "id": "2026-12-18-rundown-ai",
       "title": "The Rundown AI \u2014 Dec 18: Claude digs up biology's hidden secrets",
       "description": "December eighteenth, twenty twenty six. The Rundown AI newsletter. Claude digs up biology's hidden secrets.",
