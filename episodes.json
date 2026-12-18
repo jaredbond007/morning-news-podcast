@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-18-1440",
+      "title": "The 1440 Daily Digest \u2014 Dec 18: Epstein Law, 'Dunesday,' and Second Dinner",
+      "description": "December eighteenth, twenty twenty six. The 1440 Daily Digest newsletter. Epstein Law, 'Dunesday,' and Second Dinner.",
+      "newsletter": "1440",
+      "published": "2026-12-18T09:44:46+00:00",
+      "audio": "audio/2026-12-18-1440.mp3",
+      "bytes": 2220140,
+      "duration": 277,
+      "turns": 7
+    },
+    {
       "id": "2026-12-17-robotics",
       "title": "The Rundown Robotics \u2014 Dec 17: The twenty point six billion dollar startup giving robots a brain",
       "description": "December seventeenth, twenty twenty six. The Rundown Robotics newsletter. The twenty point six billion dollar startup giving robots a brain.",
