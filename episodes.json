@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-18-rundown-ai",
+      "title": "The Rundown AI \u2014 Dec 18: Claude digs up biology's hidden secrets",
+      "description": "December eighteenth, twenty twenty six. The Rundown AI newsletter. Claude digs up biology's hidden secrets.",
+      "newsletter": "rundown-ai",
+      "published": "2026-12-18T11:24:59+00:00",
+      "audio": "audio/2026-12-18-rundown-ai.mp3",
+      "bytes": 1312364,
+      "duration": 164,
+      "turns": 6
+    },
+    {
       "id": "2026-12-18-1440",
       "title": "The 1440 Daily Digest \u2014 Dec 18: Epstein Law, 'Dunesday,' and Second Dinner",
       "description": "December eighteenth, twenty twenty six. The 1440 Daily Digest newsletter. Epstein Law, 'Dunesday,' and Second Dinner.",

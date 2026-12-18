@@ -1,0 +1,14 @@
+DATE: 2026-12-18
+SOURCE: drive-folder
+---
+December eighteenth, twenty twenty six. The Rundown AI newsletter. Claude digs up biology's hidden secrets.
+
+Anthropic published an open catalog of two hundred seventy candidate discoveries in molecular biology surfaced by Claude, spanning gene editing to disease, and is offering scientists up to one hundred million dollars in grants to test them. Claude agents combed public biology data and generated about two point three million raw leads, with other agents critiquing them and checking them against the literature, and about sixty thousand reached review. The top pick, FRIDGE, is a possible family of DNA cutting enzymes that might aid gene editing. Another suggests cells may stitch back RNA scraps shredded by an antiviral defense, creating odd protein bits that could contribute to autoimmune disease, while others propose a go to mouse cancer model may actually be four unrelated tumors. Anthropic's lab has early support for four so far, and it is offering one hundred twenty thousand dollars in cash plus one hundred thousand in Claude credits per conjecture to test the rest.
+
+In Rowan's Corner, beginner tip number four is to connect your apps through plugins, so your chatbot can pull in Gmail, Google Calendar, Drive and Notion instead of you copying and pasting. Rowan also shares a free prompt that reviews your twenty twenty six through those connections to build twenty twenty seven goals. The full tip is in the email.
+
+The AI training guide shows how to have AI ask you five questions, one at a time, before it drafts a handoff for a teammate, so it catches conditions that change the plan, like waiting on client approval. The full guide is in the email.
+
+Commerce Secretary Howard Lutnick told senators his department is drafting a rule requiring chipmakers like Nvidia to remotely shut down export restricted chips that turn up in China, during a hearing over how Nvidia's GPUs ended up there. He said the chips would carry software that works like the equivalent of a GPS, making them brick and shut down in China, and that he expects the rule within a month. He named Nvidia directly, saying smuggling is happening and Commerce lacks the resources to stop it all. Nvidia's security chief said in twenty twenty five its GPUs should not have kill switches, though it now requires non US cloud providers to run its location tracking tool. The Rundown warns the rule could slow smuggling but also scare off foreign buyers and speed China's push for its own chips.
+
+The community AI workflow of the day comes from reader Steve Kellogg, who used Claude's new iPhone widget builder to track an AI made Christmas animated short on YouTube, pulling views and likes every thirty minutes and projecting them through December twenty sixth, without opening YouTube. The full workflow is in the email.
