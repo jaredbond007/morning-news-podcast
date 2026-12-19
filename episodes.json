@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-19-superhuman",
+      "title": "Superhuman \u2014 Dec 19: Are Amazon robots creating better jobs?",
+      "description": "December nineteenth, twenty twenty six. The Superhuman newsletter. Are Amazon robots creating better jobs?",
+      "newsletter": "superhuman",
+      "published": "2026-12-19T17:24:46+00:00",
+      "audio": "audio/2026-12-19-superhuman.mp3",
+      "bytes": 1288748,
+      "duration": 161,
+      "turns": 6
+    },
+    {
       "id": "2026-12-19-1440",
       "title": "The 1440 Daily Digest \u2014 Dec 19: Mangione Sentencing, Theranos Files, and an Ikea Marathon",
       "description": "December nineteenth, twenty twenty six. The 1440 Daily Digest newsletter. Mangione Sentencing, Theranos Files, and an Ikea Marathon.",
