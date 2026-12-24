@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-24-1440",
+      "title": "The 1440 Daily Digest \u2014 Dec 24: Christmas Tally, Ukraine Truce, and Party Poopers",
+      "description": "December twenty fourth, twenty twenty six. The 1440 Daily Digest newsletter. Christmas Tally, Ukraine Truce, and Party Poopers.",
+      "newsletter": "1440",
+      "published": "2026-12-24T09:44:31+00:00",
+      "audio": "audio/2026-12-24-1440.mp3",
+      "bytes": 2073452,
+      "duration": 259,
+      "turns": 7
+    },
+    {
       "id": "2026-12-23-1440",
       "title": "The 1440 Daily Digest \u2014 Dec 23: Clint Eastwood, Starship Milestone, and High Maintenance Mascots",
       "description": "December twenty third, twenty twenty six. The 1440 Daily Digest newsletter. Clint Eastwood, Starship Milestone, and High Maintenance Mascots.",
