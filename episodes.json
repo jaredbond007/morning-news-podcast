@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-28-superhuman",
+      "title": "Superhuman \u2014 Dec 28: Anthropic is in hot water, again",
+      "description": "December twenty eighth, twenty twenty six. The Superhuman newsletter. Anthropic is in hot water, again.",
+      "newsletter": "superhuman",
+      "published": "2026-12-28T14:38:31+00:00",
+      "audio": "audio/2026-12-28-superhuman.mp3",
+      "bytes": 1234220,
+      "duration": 154,
+      "turns": 7
+    },
+    {
       "id": "2026-12-28-1440",
       "title": "The 1440 Daily Digest \u2014 Dec 28: Cuba Reports, Bladder Control Study, and America's Happiest Cities",
       "description": "December twenty eighth, twenty twenty six. The 1440 Daily Digest newsletter. Cuba Reports, Bladder Control Study, and America's Happiest Cities.",
