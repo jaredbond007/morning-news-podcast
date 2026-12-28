@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-28-robotics",
+      "title": "The Rundown Robotics \u2014 Dec 28: BYD challenges Tesla's robotaxi dream",
+      "description": "December twenty eighth, twenty twenty six. The Rundown Robotics newsletter. BYD challenges Tesla's robotaxi dream.",
+      "newsletter": "robotics",
+      "published": "2026-12-28T15:44:29+00:00",
+      "audio": "audio/2026-12-28-robotics.mp3",
+      "bytes": 1482284,
+      "duration": 185,
+      "turns": 5
+    },
+    {
       "id": "2026-12-28-superhuman",
       "title": "Superhuman \u2014 Dec 28: Anthropic is in hot water, again",
       "description": "December twenty eighth, twenty twenty six. The Superhuman newsletter. Anthropic is in hot water, again.",
