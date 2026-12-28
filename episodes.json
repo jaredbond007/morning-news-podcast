@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-28-1440",
+      "title": "The 1440 Daily Digest \u2014 Dec 28: Cuba Reports, Bladder Control Study, and America's Happiest Cities",
+      "description": "December twenty eighth, twenty twenty six. The 1440 Daily Digest newsletter. Cuba Reports, Bladder Control Study, and America's Happiest Cities.",
+      "newsletter": "1440",
+      "published": "2026-12-28T09:45:34+00:00",
+      "audio": "audio/2026-12-28-1440.mp3",
+      "bytes": 2097260,
+      "duration": 262,
+      "turns": 7
+    },
+    {
       "id": "2026-12-24-1440",
       "title": "The 1440 Daily Digest \u2014 Dec 24: Christmas Tally, Ukraine Truce, and Party Poopers",
       "description": "December twenty fourth, twenty twenty six. The 1440 Daily Digest newsletter. Christmas Tally, Ukraine Truce, and Party Poopers.",
