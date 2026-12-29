@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-29-superhuman",
+      "title": "Superhuman \u2014 Dec 29: OpenAI gives users new powers",
+      "description": "December twenty ninth, twenty twenty six. The Superhuman newsletter. OpenAI gives users new powers.",
+      "newsletter": "superhuman",
+      "published": "2026-12-29T14:30:22+00:00",
+      "audio": "audio/2026-12-29-superhuman.mp3",
+      "bytes": 1372844,
+      "duration": 172,
+      "turns": 7
+    },
+    {
       "id": "2026-12-29-1440",
       "title": "The 1440 Daily Digest \u2014 Dec 29: Cuba Fallout, Chip Smuggling, and the Pope's Puppy",
       "description": "December twenty ninth, twenty twenty six. The 1440 Daily Digest newsletter. Cuba Fallout, Chip Smuggling, and the Pope's Puppy.",
