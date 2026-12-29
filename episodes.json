@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-29-1440",
+      "title": "The 1440 Daily Digest \u2014 Dec 29: Cuba Fallout, Chip Smuggling, and the Pope's Puppy",
+      "description": "December twenty ninth, twenty twenty six. The 1440 Daily Digest newsletter. Cuba Fallout, Chip Smuggling, and the Pope's Puppy.",
+      "newsletter": "1440",
+      "published": "2026-12-29T09:45:30+00:00",
+      "audio": "audio/2026-12-29-1440.mp3",
+      "bytes": 2085932,
+      "duration": 261,
+      "turns": 7
+    },
+    {
       "id": "2026-12-28-robotics",
       "title": "The Rundown Robotics \u2014 Dec 28: BYD challenges Tesla's robotaxi dream",
       "description": "December twenty eighth, twenty twenty six. The Rundown Robotics newsletter. BYD challenges Tesla's robotaxi dream.",
