@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-30-rundown-ai",
+      "title": "The Rundown AI \u2014 Dec 30: Grading our twenty twenty six AI predictions",
+      "description": "December thirtieth, twenty twenty six. The Rundown AI newsletter. Grading our twenty twenty six AI predictions.",
+      "newsletter": "rundown-ai",
+      "published": "2026-12-30T11:24:12+00:00",
+      "audio": "audio/2026-12-30-rundown-ai.mp3",
+      "bytes": 1480172,
+      "duration": 185,
+      "turns": 6
+    },
+    {
       "id": "2026-12-29-superhuman",
       "title": "Superhuman \u2014 Dec 29: OpenAI gives users new powers",
       "description": "December twenty ninth, twenty twenty six. The Superhuman newsletter. OpenAI gives users new powers.",
