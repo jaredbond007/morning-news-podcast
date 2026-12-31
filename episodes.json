@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-31-rundown-ai",
+      "title": "The Rundown AI \u2014 Dec 31: The Rundown's twenty twenty six year in review",
+      "description": "December thirty first, twenty twenty six. The Rundown AI newsletter. The Rundown's twenty twenty six year in review.",
+      "newsletter": "rundown-ai",
+      "published": "2026-12-31T11:23:50+00:00",
+      "audio": "audio/2026-12-31-rundown-ai.mp3",
+      "bytes": 1193708,
+      "duration": 149,
+      "turns": 6
+    },
+    {
       "id": "2026-12-30-superhuman",
       "title": "Superhuman \u2014 Dec 30: Google hacked in major cybersecurity blow",
       "description": "December thirtieth, twenty twenty six. The Superhuman newsletter. Google hacked in major cybersecurity blow.",
