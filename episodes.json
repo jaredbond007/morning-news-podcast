@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2026-12-31-superhuman",
+      "title": "Superhuman \u2014 Dec 31: Anthropic PR crisis deepens",
+      "description": "December thirty first, twenty twenty six. The Superhuman newsletter. Anthropic PR crisis deepens.",
+      "newsletter": "superhuman",
+      "published": "2026-12-31T14:29:42+00:00",
+      "audio": "audio/2026-12-31-superhuman.mp3",
+      "bytes": 1263788,
+      "duration": 158,
+      "turns": 7
+    },
+    {
       "id": "2026-12-31-rundown-ai",
       "title": "The Rundown AI \u2014 Dec 31: The Rundown's twenty twenty six year in review",
       "description": "December thirty first, twenty twenty six. The Rundown AI newsletter. The Rundown's twenty twenty six year in review.",
