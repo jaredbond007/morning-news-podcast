@@ -1,6 +1,17 @@
 {
   "episodes": [
     {
+      "id": "2027-01-01-1440",
+      "title": "The 1440 Daily Digest \u2014 Jan 1: The Best of Humankind in Twenty Twenty Six",
+      "description": "January first, twenty twenty seven. The 1440 Daily Digest newsletter. The Best of Humankind in Twenty Twenty Six.",
+      "newsletter": "1440",
+      "published": "2027-01-01T09:44:32+00:00",
+      "audio": "audio/2027-01-01-1440.mp3",
+      "bytes": 1115948,
+      "duration": 139,
+      "turns": 5
+    },
+    {
       "id": "2026-12-31-robotics",
       "title": "The Rundown Robotics \u2014 Dec 31: Robotics' wild twenty twenty six, in seven stories",
       "description": "December thirty first, twenty twenty six. The Rundown Robotics newsletter. Robotics' wild twenty twenty six, in seven stories.",
